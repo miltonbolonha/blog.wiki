@@ -8,7 +8,6 @@
 
 # ENG
 
-* [Home](https://github.com/miltonbolonha/blog/wiki)
 * [Overview](https://github.com/miltonbolonha/blog/wiki/Overview)
     * [What we got](https://github.com/miltonbolonha/blog/wiki/Overview#features-factory-advantages)
     * [What comes next](https://github.com/miltonbolonha/blog/wiki/Overview#what-comes-next)
