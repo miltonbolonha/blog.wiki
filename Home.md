@@ -6,12 +6,10 @@ Comece com este tutorial para lançar seu projeto em 5 minutos. Vamos construir 
 terminal
 
 ```
-git clone https://github.com/Marc-Lou-Org/ship-fast.git [NOME_DO_SEU_APLICATIVO]
+git clone https://github.com/miltonbolonha/blog.git [NOME_DO_SEU_APLICATIVO]
 cd [NOME_DO_SEU_APLICATIVO]
-git checkout supabase
-npm install
 git remote remove origin
-npm run dev
+npm i && npm run dev
 ```
 
 O Atomic Theme ⚛️ requer Node 18.17 ou superior. 
