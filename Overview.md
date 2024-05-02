@@ -76,6 +76,7 @@
 - MailChimp Integration for User Database
 - GitHub Action to automatically update theme;
 - Update function for new theme version;
+- Stripe integration;
 - ChatGPT;
 - Implement StackBit Visual Editor.
 
