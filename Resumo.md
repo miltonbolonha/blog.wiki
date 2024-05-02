@@ -1,0 +1,89 @@
+## Temos (Vantagens de Fábrica)
+
+- Site estático
+- Versão Desktop e Mobile
+- Página Simples
+- Postagem Única
+- Página Inicial
+- Últimos Artigos
+- Arquivo de Postagem
+- Pasta Pública
+- SEO schema
+- SEO metas
+- SEO shareable infos
+- SEO HTML elements
+- Aria Labels
+- Servidor Serverless
+- Capacidades de web blog
+- Interface para edição de conteúdo, CMS
+- Sistema de Geolocalização
+- Postagens Geo Personalizadas
+- Sistema de Envio e Recebimento de E-mails
+- Formulário de Contato
+- ADS na postagem
+- Postagens Relacionadas
+- TOC - Tabela de Conteúdo
+- Estado Leia Mais para Postagens
+- SASS
+- Estilos SASS customizados
+- MarkDown para HTML
+- Sanitização de MarkDown
+- Âncora para Títulos da Postagem
+- Imagens Responsivas para Cloudinary
+- GitHub Template
+- Padrões da Comunidade GitHub
+- Padrão Fonte Source
+- Manifest.json
+- Arquivos de design no Figma
+- Bundle super reduzido
+- Integração Cloudinary
+- Integração SendGrid
+- Integração Google Tag Manager
+- Integração Google Analytics
+- Integração Google ADS
+- Integração GitHub Actions para Pre-Release
+- NPM Workspace
+- Multi Repo, Git Module
+- Alto desempenho
+- Segurança avançada
+- Custo significativamente menor
+- Ótima experiência do desenvolvedor
+- Documentação
+- Testado, aprovado e recomendado por quem usa
+
+## Pretendemos
+
+- Otimizar a performance, reduzindo a quantidade de dados carregada por página e usar getSideProps dentro das - páginas;
+- Organizar GitHub Issues com as tarefas;
+- Documentação;
+- Tradução da documentação para o inglês;
+- Reorganização das capacidades de estilo e variáveis de estilo;
+- Logos principais responsivos;
+- Novo design padrão;
+- Página com componentes visuais mais comuns;
+- Otimizar Manifest.json;
+- Função para links, abrir em nova janela;
+- Nova solução para sitemaps
+- AMP Stories;
+- PWA app;
+- Notificações PUSH;
+- Postagem de Áudio;
+- Postagem de Vídeo;
+- Componentes customizados;
+- Aviso de erro 404 log para Slack;
+- Redirecionamento inteligente para erros 301;
+- Sistema de testes;
+- Integração MailChimp para Banco de Dados de Usuários
+- GitHub Action para atualizar o tema automaticamente;
+- Função atualizar para nova versão do tema;
+- Storybook;
+- ChatGPT;
+- Implementar Editor Visual StackBit.
+
+## Em estudo
+
+- Postagens criadas por Inteligência Artificial;
+- Imagens geradas por I.A.;
+- Imagens para redes sociais responsivas geradas por Cloudinary;
+- Layout gerado por I.A.;
+- Heatmap e analytics próprios;
