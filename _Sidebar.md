@@ -3,7 +3,7 @@
 * [Home](https://github.com/miltonbolonha/blog/wiki)
 * [Resumo](https://github.com/miltonbolonha/blog/wiki/Resumo)
     * [Temos (Vantagens de Fábrica)](https://github.com/miltonbolonha/blog/wiki/Resumo#temos-vantagens-de-f%C3%A1brica)
-    * [Pretendemos](https://github.com/miltonbolonha/blog/wiki/Resumo#pretendemos)
+    * [Próximos passos](https://github.com/miltonbolonha/blog/wiki/Resumo#próximos-passos)
     * [Em estudo](https://github.com/miltonbolonha/blog/wiki/Resumo#em-estudo)
 
 # ENG
