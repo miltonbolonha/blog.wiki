@@ -51,7 +51,7 @@
 - Documentation
 - Tested, Approved, and Recommended by Users
 
-## Future Plans
+## What comes next?
 
 - Optimize performance by reducing the amount of data loaded per page and using getSideProps within pages;
 - Organize GitHub Issues with tasks;
