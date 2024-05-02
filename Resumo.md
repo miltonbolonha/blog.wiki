@@ -77,6 +77,7 @@
 - GitHub Action para atualizar o tema automaticamente;
 - Função atualizar para nova versão do tema;
 - Storybook;
+- Sistema de Pagamento;
 - ChatGPT;
 - Implementar Editor Visual StackBit.
 
