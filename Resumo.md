@@ -51,7 +51,7 @@
 - Documentação
 - Testado, aprovado e recomendado por quem usa
 
-## Pretendemos
+## Próximos passos
 
 - Otimizar a performance, reduzindo a quantidade de dados carregada por página e usar getSideProps dentro das - páginas;
 - Organizar GitHub Issues com as tarefas;
@@ -74,6 +74,7 @@
 - Redirecionamento inteligente para erros 301;
 - Sistema de testes;
 - Integração MailChimp para Banco de Dados de Usuários
+- ClerkJS integração para sistema de login;
 - GitHub Action para atualizar o tema automaticamente;
 - Função atualizar para nova versão do tema;
 - Storybook;
