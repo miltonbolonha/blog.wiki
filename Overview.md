@@ -73,7 +73,8 @@
 - 404 error log notification to Slack;
 - Smart redirection for 301 errors;
 - Testing system;
-- MailChimp Integration for User Database
+- MailChimp Integration for User Database;
+- ClerkJS integration for login system;
 - GitHub Action to automatically update theme;
 - Update function for new theme version;
 - Stripe integration;
