@@ -6,7 +6,7 @@
     * [Pretendemos](https://github.com/miltonbolonha/blog/wiki/Resumo#pretendemos)
     * [Em estudo](https://github.com/miltonbolonha/blog/wiki/Resumo#em-estudo)
 
-# EN_USA
+# ENG
 
 * [Home](https://github.com/miltonbolonha/blog/wiki)
 * [Resumo](https://github.com/miltonbolonha/blog/wiki/Resumo)
